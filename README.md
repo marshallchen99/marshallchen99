@@ -4,9 +4,11 @@ Computer Science undergraduate at Beijing University of Technology (BJUT). I wor
 time-series forecasting and workload modeling, LLM deployment and evaluation, and
 FPGA / embedded systems.
 
-My projects are designed and implemented by me; AI coding assistants were used for a small
-portion of the code and documentation. Each repository's README has an authorship section
-covering team work, course skeletons and AI use.
+Course and application projects were designed and implemented by me. On those, AI coding
+assistants were used for a small portion of the code and documentation.
+[grokking-mechinterp](https://github.com/marshallchen99/grokking-mechinterp) is different:
+design, implementation, analysis and writing had substantial AI assistance, and the
+experiments were run on my own machine. Each repository's README states its own scope.
 
 - First-author paper: **DIBWG: A Diversity-Interdependency-Aware Framework for Batch Workload Generation**,
   Proc. SPIE 14142 (AHPCAI 2025). [DOI 10.1117/12.3107318](https://doi.org/10.1117/12.3107318)
@@ -16,6 +18,7 @@ covering team work, course skeletons and AI use.
 
 | Project | What it is | Stack |
 | --- | --- | --- |
+| [grokking-mechinterp](https://marshallchen99.github.io/grokking-mechinterp/) | Reproduction of grokking on `(a+b) mod 113`: the Fourier circuit, controlled weight ablations, discrete-log multiplication, and a separate follow-up on when random-split accuracy is symmetry lookup. [Repository](https://github.com/marshallchen99/grokking-mechinterp) | PyTorch |
 | [dibwg-batch-workload-generation](https://github.com/marshallchen99/dibwg-batch-workload-generation) | Project page for the DIBWG paper: K-Medoids job clustering, FP-Growth co-arrival mining and ARIMA + Markov generation on the Alibaba 2018 trace; up to 22.24% lower MAPE and 28.75% lower RMSE than the strongest baseline (code release in preparation) | K-Medoids, FP-Growth, ARIMA |
 | [dlinear-ltsf-reproduction](https://github.com/marshallchen99/dlinear-ltsf-reproduction) | Reproduction of DLinear / NLinear / Linear against 6 baselines on 4 datasets, with look-back and RevIN studies | PyTorch |
 | [pynq-audio-voice-assistant](https://github.com/marshallchen99/pynq-audio-voice-assistant) | Audio subsystem for a team-built PYNQ-Z1 robot car: PDM RTL, AXI DMA drivers, voice assistant, and the fix for an AXI HP-port contention bug | Verilog, Zynq, Python |
