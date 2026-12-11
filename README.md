@@ -13,8 +13,8 @@ Course and engineering projects below were designed and implemented by me, with 
 | Project | Overview | Stack |
 | --- | --- | --- |
 | [**grokking-mechinterp**](https://marshallchen99.github.io/grokking-mechinterp/) | Reproduction and mechanistic analysis of grokking on `(a + b) mod 113`: Fourier circuit extraction, controlled weight ablations (`99.98%` vs. `1.05%`), discrete-log multiplication, and a separate orbit-split separability follow-up. ([Repository](https://github.com/marshallchen99/grokking-mechinterp)) | PyTorch, NumPy |
-| [**dlinear-ltsf-reproduction**](https://github.com/marshallchen99/dlinear-ltsf-reproduction) | From-scratch PyTorch reproduction of DLinear / NLinear / Linear across 144 benchmark runs (9 methods × 4 datasets × 4 horizons), plus look-back sensitivity and conditional RevIN studies with automated unit & CSV/JSON integrity checks. | PyTorch, pandas, scikit-learn, statsmodels |
-| [**pynq-audio-voice-assistant**](https://github.com/marshallchen99/pynq-audio-voice-assistant) | End-to-end FPGA audio subsystem on Zynq-7020 (PYNQ-Z1): custom PDM capture/playback Verilog RTL, dual AXI DMA drivers, root-cause isolation of an AXI HP0 bus-contention bug (`74×` RMS drop under live video), TCP audio server, and on-demand voice assistant. | Verilog, Zynq / Vivado, Python, Linux systemd |
+| [**dlinear-ltsf-reproduction**](https://github.com/marshallchen99/dlinear-ltsf-reproduction) | From-scratch PyTorch reproduction of DLinear / NLinear / Linear across 144 main runs + 24 Shared vs. Individual ablations, with learned temporal-weight visualization, look-back/RevIN studies, and automated integrity tests. | PyTorch, pandas, scikit-learn, statsmodels |
+| [**pynq-audio-voice-assistant**](https://github.com/marshallchen99/pynq-audio-voice-assistant) | End-to-end FPGA audio subsystem on Zynq-7020 (PYNQ-Z1): custom PDM Verilog RTL with simulated VCD timing verification, dual AXI DMA drivers, HP0/HP1 bus-contention fix (`74×` RMS drop under live video), TCP audio server, and on-demand voice assistant. | Verilog, Zynq / Vivado, Python, Linux systemd |
 
 ---
 
