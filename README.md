@@ -23,7 +23,8 @@ I built the audio subsystem for a team vehicle project and traced a microphone s
 ## Internships
 
 - **Z.AI Co., Ltd.** · Security Intelligence Technology Intern · 2026<br>
-  LLM deployment on NVIDIA GPUs and Huawei Ascend NPUs, offline deployment automation, and model and agent evaluation.
+  I used rejection sampling to select model-generated explanations for a vulnerability detection dataset. I removed metadata that revealed the labels and checked the explanations against the code changes in the corresponding patches.<br>
+  I deployed LLMs with vLLM on NVIDIA GPUs and Huawei Ascend NPUs. For networks without internet access, I automated deployment of the entire multi-service platform using a single configuration file.
 - **China Unicompay Co., Ltd.** · Technical Department Intern · 2025<br>
   An enterprise policy Q&A assistant with document retrieval, selective OCR and chart extraction using OpenCLIP and a vision-language model.
 
