@@ -1,32 +1,32 @@
-### Hi, I'm Runtian Chen
+# Runtian Chen
 
-Final-year Computer Science and Technology undergraduate at **Beijing University of Technology (BJUT)**. I work on machine learning evaluation, LLM deployment and data engineering, time-series modeling, and embedded/FPGA systems.
+I'm a final-year Computer Science and Technology undergraduate at **Beijing University of Technology**. My work spans machine learning evaluation, time-series forecasting and embedded systems.
 
-Course and engineering projects below were designed and implemented by me, with AI coding assistants used for a small portion of the code and documentation. [grokking-mechinterp](https://github.com/marshallchen99/grokking-mechinterp) is different: its design, implementation, analysis, and writing involved substantial AI assistance, while all experiments were run on my own machine. Each repository's README states its exact scope.
+## Selected projects
 
-- **First-author publication:** *DIBWG: A diversity-interdependency-aware framework for batch workload generation*, Proc. SPIE 14142 (AHPCAI 2025), pp. 22–32. [DOI: 10.1117/12.3107318](https://doi.org/10.1117/12.3107318)
+### [Grokking in modular arithmetic](https://github.com/marshallchen99/grokking-mechinterp) · [Interactive demo](https://marshallchen99.github.io/grokking-mechinterp/)
 
----
+A one-layer Transformer sees pairs of numbers and their sums modulo 113. It learns the training examples long before it generalizes. The demo traces that gap through training, and the code tests which Fourier components the network needs by removing them from its weights.
 
-#### Selected Public Projects
+### [DLinear for time-series forecasting](https://github.com/marshallchen99/dlinear-ltsf-reproduction)
 
-| Project | Overview | Stack |
-| --- | --- | --- |
-| [**grokking-mechinterp**](https://marshallchen99.github.io/grokking-mechinterp/) | Reproduction and mechanistic analysis of grokking on `(a + b) mod 113`: Fourier circuit extraction, controlled weight ablations (`99.98%` vs. `1.05%`), discrete-log multiplication, and a separate orbit-split separability follow-up. ([Repository](https://github.com/marshallchen99/grokking-mechinterp)) | PyTorch, NumPy |
-| [**dlinear-ltsf-reproduction**](https://github.com/marshallchen99/dlinear-ltsf-reproduction) | From-scratch PyTorch reproduction of DLinear / NLinear / Linear across 144 main runs + 24 Shared vs. Individual ablations, with learned temporal-weight visualization, look-back/RevIN studies, and automated integrity tests. | PyTorch, pandas, scikit-learn, statsmodels |
-| [**pynq-audio-voice-assistant**](https://github.com/marshallchen99/pynq-audio-voice-assistant) | End-to-end FPGA audio subsystem on Zynq-7020 (PYNQ-Z1): custom PDM Verilog RTL with simulated VCD timing verification, dual AXI DMA drivers, HP0/HP1 bus-contention fix (`74×` RMS drop under live video), TCP audio server, and on-demand voice assistant. | Verilog, Zynq / Vivado, Python, Linux systemd |
+I implemented three linear forecasting models in PyTorch. In a four-dataset benchmark, all three cases where shared DLinear trailed a small Transformer were on Weather. A follow-up compared shared and per-variable weights across 12 settings. [Results and learned weights](https://github.com/marshallchen99/dlinear-ltsf-reproduction#what-changed-on-weather)
 
----
+### [PYNQ-Z1 audio and voice assistant](https://github.com/marshallchen99/pynq-audio-voice-assistant)
 
-#### Industry Experience
+I built the audio subsystem for a team vehicle project and traced a microphone slowdown during video streaming to a shared AXI port. The repository includes Verilog capture and playback modules, Python DMA drivers, [recording diagnostics](https://github.com/marshallchen99/pynq-audio-voice-assistant/blob/master/docs/noise_investigation.md) and [RTL simulations](https://github.com/marshallchen99/pynq-audio-voice-assistant/blob/master/docs/rtl_verification.md).
 
-- **Z.AI Co., Ltd.** — Security Intelligence Technology Intern *(Jul 2026 – Present)*: LLM deployment with vLLM on NVIDIA GPUs and Huawei Ascend NPUs, offline automation of a 19-microservice platform, domain-model and agent safety evaluation, and chain-of-thought dataset engineering for vulnerability detection.
-- **China Unicompay Co., Ltd.** — Technical Department Intern *(Jul 2025 – Sep 2025)*: Enterprise policy Q&A assistant on Dify, selective OCR for scanned PDFs, two-step chart extraction (OpenCLIP + vision-language model), and LoRA style fine-tuning.
+## Publication
 
----
+**Runtian Chen** and Yi Liang. [DIBWG: a diversity-interdependency-aware framework for batch workload generation](https://doi.org/10.1117/12.3107318). *Proceedings of SPIE*, AHPCAI 2025, published March 2026.
 
-#### Technical Stack
+## Internships
 
-- **Languages:** Python, C/C++, SQL, JavaScript, Verilog
-- **ML & LLM:** PyTorch, vLLM, Dify, LLaMA-Factory, Ollama, scikit-learn, pandas, statsmodels
-- **Systems & Hardware:** Linux, Docker, systemd, MySQL, Vivado / Zynq-7020, Arduino
+- **Z.AI Co., Ltd.** · Security Intelligence Technology Intern · 2026<br>
+  LLM deployment on NVIDIA GPUs and Huawei Ascend NPUs, offline deployment automation, and model and agent evaluation.
+- **China Unicompay Co., Ltd.** · Technical Department Intern · 2025<br>
+  An enterprise policy Q&A assistant with document retrieval, selective OCR and chart extraction using OpenCLIP and a vision-language model.
+
+## Contributions
+
+DLinear was an individual course submission. On PYNQ I was responsible for audio; a teammate integrated the full FPGA design. AI coding tools assisted with a small part of the original coursework and with later experiments, tests and documentation. The grokking study involved substantial AI assistance in experiment design, implementation, analysis and writing. Each repository describes the scope in more detail.
